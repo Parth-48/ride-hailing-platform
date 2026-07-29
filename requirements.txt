@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic
+pytest
+httpx
+redis
+sqlalchemy
+pymysql
+locust
